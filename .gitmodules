@@ -1,0 +1,6 @@
+[submodule "verl"]
+	path = verl
+	url = https://github.com/verl-project/verl.git
+[submodule "LLaMA-Factory"]
+	path = LLaMA-Factory
+	url = git@github.com:hiyouga/LlamaFactory.git
